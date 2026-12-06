@@ -30,7 +30,7 @@ links:                             # shown as buttons under your name (icons are
 show:
   advisor: false
   location: false
-  pronouns: false
+  pronouns: true
 
 # ── Look & feel ──────────────────────────────────────────────────────────
 # Quiet by default: ink on paper. Try options live by adding ?customize to
@@ -39,10 +39,10 @@ show:
 # see nothing different until you commit the change here.
 theme:
   # accent: "#2f5db3" # optional colour for links; leave out for plain ink
-  style: margin       # margin (set like a paper, notes in the margin) · catalog (library index cards)
+  style: catalog       # margin (set like a paper, notes in the margin) · catalog (library index cards)
   tabs: true          # true = each top-bar item opens its own page · false = one long scrolling page
   nav: true           # the top bar (needed for tabs)
-  paper: plain        # plain · grid · dots
+  paper: dots        # plain · grid · dots
   mode: auto          # auto · light · dark   (visitors can still toggle)
   fonts: web          # web = Google Fonts · system = no external requests
   # font_cdn: https://fonts.loli.net   # a Google Fonts mirror reachable from mainland China
@@ -134,7 +134,6 @@ sections:
 # Optional fine-tuning
 # order: [news, publications, experience, awards, service]   # sections below the header; the bio always sits under your name
 # menu: [about, publications, { label: Blog, url: "https://…" }]   # top-bar items; false hides them
-# short_name: Lin                # name shown in the top bar
 # footer: "© 2026 Mochi Purrington"
-# updated: auto       # auto · false · or a fixed date like 2026-11
-# credit: true        # “Built with Colophon” in the footer
+ updated: auto       # auto · false · or a fixed date like 2026-11
+ credit: true        # “Built with Colophon” in the footer
