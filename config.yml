@@ -6,17 +6,16 @@
 #  Text fields accept light Markdown: **bold**, *italic*, `code`, [link](url).
 # ──────────────────────────────────────────────────────────────────────────
 
-name: Mochi Purrington
-name_alt: 糯米喵                     # optional · your name in the other language; shown instead of `name` on the Chinese page
-pronouns: she/her                  # optional · shown with show.pronouns: true
-role: PhD Student in Computer Science
-affiliation: "[Aoao University](https://example.edu)"
-advisor:                           # optional · shown with show.advisor: true; `url` is optional
-  - name: Prof. Bread
-    url: https://example.edu/~bread
+name: Kiri Thornalley
+pronouns: they/them                  # optional · shown with show.pronouns: true
+#role: PhD Student in Computer Science
+#affiliation: "[Aoao University](https://example.edu)"
+#advisor:                           # optional · shown with show.advisor: true; `url` is optional
+#  - name: Prof. Bread
+#    url: https://example.edu/~bread
 
 avatar: assets/avatar.webp          # your photo, e.g. assets/avatar.jpg · leave empty for a monogram
-email: mochi@example.edu        # rendered by script, so naive scrapers never see it
+#email: mochi@example.edu        # rendered by script, so naive scrapers never see it
 
 location: Aoao Town           # optional · shown with show.location: true
 # location_url: https://maps.google.com/?q=Aoao   # optional · makes the location a map link
@@ -40,19 +39,19 @@ show:
 theme:
   # accent: "#2f5db3" # optional colour for links; leave out for plain ink
   style: catalog       # margin (set like a paper, notes in the margin) · catalog (library index cards)
-  tabs: true          # true = each top-bar item opens its own page · false = one long scrolling page
+  tabs: false          # true = each top-bar item opens its own page · false = one long scrolling page
   nav: true           # the top bar (needed for tabs)
   paper: dots        # plain · grid · dots
   mode: auto          # auto · light · dark   (visitors can still toggle)
   fonts: web          # web = Google Fonts · system = no external requests
-  # font_cdn: https://fonts.loli.net   # a Google Fonts mirror reachable from mainland China
+  font_cdn: https://fonts.loli.net   # a Google Fonts mirror reachable from mainland China
 
 lang: en              # en · zh   (section headings and small labels)
 # Bilingual site: add config.zh.yml with only the fields you want translated
 # (see the sample next to this file). A 中 / EN switch then appears in the top bar.
 
 # Spellings of your name to highlight in author lists.
-me: [Mochi Purrington, M. Purrington]
+me: [Kiri Thornalley, K.A. Thornalley]
 
 # ── Content ──────────────────────────────────────────────────────────────
 about: |
