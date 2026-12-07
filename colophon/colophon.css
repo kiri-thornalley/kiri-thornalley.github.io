@@ -20,7 +20,7 @@
 :root, [data-style="margin"] {
   --bg: #fbfaf7; --card: #fbfaf7; --ink: #1d1c1a; --ink-2: #45433f; --muted: #8b877f;
   --rule: #e7e3db; --rule-2: #d6d1c6;
-  --accent: var(--accent-l, #394638);
+  --accent: var(--accent-l, #283527);
   --size: 1.0625rem; --lh: 1.7;
   --width: 62rem; --main: 38rem; --gap: 3.5rem;
 }
@@ -28,7 +28,7 @@
 [data-style="catalog"] {
   --bg: #ecebe6; --card: #fffefa; --ink: #1d1d1b; --ink-2: #4a4945; --muted: #756B5D;
   --rule: #dcd8cd; --rule-2: #cbc6b9;
-  --accent: var(--accent-l, #394638);
+  --accent: var(--accent-l, #283527);
   --size: 1rem; --lh: 1.65;
   --width: 58rem;
 }
