@@ -21,7 +21,7 @@ location: Aoao Town           # optional · shown with show.location: true
 # location_url: https://maps.google.com/?q=Aoao   # optional · makes the location a map link
 links:                             # shown as buttons under your name (icons are picked automatically)
   - #{ label: Scholar, url: "https://scholar.google.com/" }
-  - { label: GitHub,  url: "https://github.com/" }
+  - { label: GitHub,  url: "https://github.com/kiri-thornalley" }
   - #{ label: LinkedIn, url: "https://www.linkedin.com/" }
   - { label: CV,      url: "assets/cv.pdf" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
 
@@ -55,21 +55,12 @@ me: [Kiri Thornalley, K.A. Thornalley]
 
 # ── Content ──────────────────────────────────────────────────────────────
 about: |
-  I'm a PhD student at the School of Computer Science, [Aoao University](https://example.edu),
-  advised by [Prof. Bread](https://example.edu/~bread).
-  Before that, I received my B.S. in Computer Science from [Meow University](https://example.org),
-  with a GPA of 3.90/4.00, ranking 2/300.
-
-  My research focuses on **interpretability of large language models**, and I care
-  about whether explanations actually help the **people** who rely on them.
-  I like the philosophy of *make it inspectable first, then make it useful*, and I
-  believe a model you cannot question is a model you should not fully trust.
-  If any of this overlaps with your work, [say hello](mailto:mochi@example.edu).
+  I need to write copy here.
 
 # One line you want every visitor to see, e.g. that you're on the job market.
 #callout: I'm on the **industry job market in 2027**, looking for research roles in interpretability and human–AI interaction.
 
-interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoning]
+#interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoning]
 
 #news:
 #  show: 4             # older items fold under “Show all”
@@ -90,7 +81,7 @@ interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoni
 #      text: Passed my qualifying exam.
 
 publications:
-  file: publications.bib
+  file: MyPubs.bib
   default: selected   # selected · all  (one-page mode; with tabs the home page shows Selected and the Publications page shows All)
   previews: true      # show teaser images (the `preview` field in your .bib)
 
