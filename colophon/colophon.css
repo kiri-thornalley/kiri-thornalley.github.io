@@ -10,7 +10,7 @@
 
 :root {
   --serif: "Newsreader", Georgia, "Noto Serif SC", "Songti SC", "SimSun", serif;
-  --sans: "Instrument Sans", "Helvetica Neue", Arial, "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --sans: "Inter", "Helvetica Neue", Arial, "Noto Serif SC", "Songti SC", "SimSun", serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, "Noto Serif SC", "Songti SC", monospace;
   --ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
   --nav-h: 3.5rem;
