@@ -20,10 +20,10 @@ avatar: assets/avatar.webp          # your photo, e.g. assets/avatar.jpg · leav
 location: Aoao Town           # optional · shown with show.location: true
 # location_url: https://maps.google.com/?q=Aoao   # optional · makes the location a map link
 links:                             # shown as buttons under your name (icons are picked automatically)
-  - { label: Scholar, url: "https://scholar.google.com/" }
+  - #{ label: Scholar, url: "https://scholar.google.com/" }
   - { label: GitHub,  url: "https://github.com/" }
-  - { label: LinkedIn, url: "https://www.linkedin.com/" }
-  - { label: CV,      url: "#" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
+  - #{ label: LinkedIn, url: "https://www.linkedin.com/" }
+  - { label: CV,      url: "assets/cv.pdf" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
 
 # Extra profile lines. Off by default; set to true to show them.
 show:
@@ -37,7 +37,7 @@ show:
 # snippet it gives you over this block. The panel only previews: visitors
 # see nothing different until you commit the change here.
 theme:
-  # accent: "#2f5db3" # optional colour for links; leave out for plain ink
+  accent: "#702f35" # optional colour for links; leave out for plain ink
   style: catalog       # margin (set like a paper, notes in the margin) · catalog (library index cards)
   tabs: false          # true = each top-bar item opens its own page · false = one long scrolling page
   nav: true           # the top bar (needed for tabs)
@@ -67,27 +67,27 @@ about: |
   If any of this overlaps with your work, [say hello](mailto:mochi@example.edu).
 
 # One line you want every visitor to see, e.g. that you're on the job market.
-callout: I'm on the **industry job market in 2027**, looking for research roles in interpretability and human–AI interaction.
+#callout: I'm on the **industry job market in 2027**, looking for research roles in interpretability and human–AI interaction.
 
 interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoning]
 
-news:
-  show: 4             # older items fold under “Show all”
-  items:
-    - date: 2026-11
-      text: Released [CounterBench v2](https://example.com) with 40 new explanation tasks.
-    - date: 2026-09
-      text: "*Glass-Box Agents* received an **oral** at NeurIPS 2026 — see you in San Diego."
-    - date: 2026-06
-      text: Started a research internship with the alignment team at Example Labs.
-    - date: 2026-03
-      text: Gave a talk on faithful explanations at the Meow ML Seminar.
-    - date: 2026-01
-      text: Two papers accepted to ICLR 2026.
-    - date: 2025-12
-      text: Received the National Scholarship for Graduate Students.
-    - date: 2025-08
-      text: Passed my qualifying exam.
+#news:
+#  show: 4             # older items fold under “Show all”
+#  items:
+#    - date: 2026-11
+#      text: Released [CounterBench v2](https://example.com) with 40 new explanation tasks.
+#    - date: 2026-09
+#      text: "*Glass-Box Agents* received an **oral** at NeurIPS 2026 — see you in San Diego."
+#    - date: 2026-06
+#      text: Started a research internship with the alignment team at Example Labs.
+#    - date: 2026-03
+#      text: Gave a talk on faithful explanations at the Meow ML Seminar.
+#    - date: 2026-01
+#      text: Two papers accepted to ICLR 2026.
+#    - date: 2025-12
+#      text: Received the National Scholarship for Graduate Students.
+#    - date: 2025-08
+#      text: Passed my qualifying exam.
 
 publications:
   file: publications.bib
@@ -131,8 +131,8 @@ sections:
       Co-organiser of the Aoao ML reading group.
 
 # Optional fine-tuning
-# order: [news, publications, experience, awards, service]   # sections below the header; the bio always sits under your name
+order: [publications, experience, awards, service]   # sections below the header; the bio always sits under your name
 # menu: [about, publications, { label: Blog, url: "https://…" }]   # top-bar items; false hides them
-# footer: "© 2026 Mochi Purrington"
+footer: "© 2026 Kiri Thornalley"
 updated: auto       # auto · false · or a fixed date like 2026-11
 credit: true        # “Built with Colophon” in the footer
