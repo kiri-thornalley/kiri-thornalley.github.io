@@ -51,11 +51,11 @@ lang: en              # en · zh   (section headings and small labels)
 # (see the sample next to this file). A 中 / EN switch then appears in the top bar.
 
 # Spellings of your name to highlight in author lists.
-me: [Kiri Thornalley, K.A. Thornalley]
+me: [Kiri Thornalley, K.A. Thornalley, Kiri A. Thornalley, Kiri Amabel Thornalley]
 
 # ── Content ──────────────────────────────────────────────────────────────
 about: |
-  I'm a PhD student at the School of Computer Science, [Aoao University](https://example.edu),
+  I'm a PhD student at the School of Computer Science, [Aoao University](https://example.edu).
 
 
 # One line you want every visitor to see, e.g. that you're on the job market.
@@ -88,39 +88,39 @@ publications:
 
 # Extra sections, rendered after Publications in this order.
 # Each takes `items` (date · title · detail) or free-form `markdown`.
-sections:
-  - title: Experience
-    items:
-      - date: Jun 2026 – Sep 2026
-        title: Research Intern, **Example Labs**
-        detail: Alignment team · hosted by Priya Raman
-      - date: Sep 2024 – present
-        title: PhD Student, **Aoao University**
-        detail: School of Computer Science · advised by Prof. Bread
-      - date: Jul 2023 – Sep 2023
-        title: Research Assistant, **Meow NLP Group**
-        detail: Probing classifiers for syntax in small language models
-      - date: Sep 2020 – Jun 2024
-        title: B.S. in Computer Science, **Meow University**
-        detail: GPA 3.90/4.00 · ranked 2/300
+#sections:
+  #- title: Experience
+  #  items:
+  #    - date: Jun 2026 – Sep 2026
+  #      title: Research Intern, **Example Labs**
+  #      detail: Alignment team · hosted by Priya Raman
+  #    - date: Sep 2024 – present
+  #      title: PhD Student, **Aoao University**
+  #      detail: School of Computer Science · advised by Prof. Bread
+  #    - date: Jul 2023 – Sep 2023
+  #      title: Research Assistant, **Meow NLP Group**
+  #      detail: Probing classifiers for syntax in small language models
+  #    - date: Sep 2020 – Jun 2024
+  #      title: B.S. in Computer Science, **Meow University**
+  #      detail: GPA 3.90/4.00 · ranked 2/300
 
-  - title: Awards
-    items:
-      - date: 2026
-        title: Example Labs PhD Fellowship, **Aoao University**
-      - date: 2025
-        title: National Scholarship for Graduate Students, **Aoao University**
-      - date: 2024
-        title: Outstanding Graduate, **Meow University**
-      - date: 2023
-        title: ICPC Asia Regional Contest, **Silver Medal**
-      - date: 2022
-        title: National Scholarship, **Meow University**
+  #- title: Awards
+  #  items:
+  #    - date: 2026
+  #      title: Example Labs PhD Fellowship, **Aoao University**
+  #    - date: 2025
+  #      title: National Scholarship for Graduate Students, **Aoao University**
+  #    - date: 2024
+  #      title: Outstanding Graduate, **Meow University**
+  #    - date: 2023
+  #      title: ICPC Asia Regional Contest, **Silver Medal**
+  #    - date: 2022
+  #      title: National Scholarship, **Meow University**
 
-  - title: Service
-    markdown: |
-      Reviewer for NeurIPS (2025, 2026), ICLR (2026), CHI (2026).
-      Co-organiser of the Aoao ML reading group.
+  #- title: Service
+  #  markdown: |
+  #    Reviewer for NeurIPS (2025, 2026), ICLR (2026), CHI (2026).
+  #    Co-organiser of the Aoao ML reading group.
 
 # Optional fine-tuning
 order: [publications, experience, awards, service]   # sections below the header; the bio always sits under your name
