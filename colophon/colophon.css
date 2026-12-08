@@ -27,7 +27,7 @@
 /* catalog: grey desk, cream cards, catalogue red */
 [data-style="catalog"] {
   --bg: #ecebe6; --card: #fffefa; --ink: #1d1d1b; --ink-2: #4a4945; --muted: #756B5D;
-  --rule: #dcd8cd; --rule-2: #cbc6b9;
+  --rule: #06ec19; --rule-2: #e91bbc;
   --accent: var(--accent-l, #0a3a06);
   --size: 1rem; --lh: 1.65;
   --width: 58rem;
