@@ -24,7 +24,7 @@ links:                             # shown as buttons under your name (icons are
   - { label: GitHub,  url: "https://github.com/kiri-thornalley" }
   - #{ label: LinkedIn, url: "https://www.linkedin.com/" }
   - { label: ORCID, url: "https://orcid.org/0000-0001-5318-4075" }
- #- { label: CV,      url: "assets/cv.pdf" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
+  - { label: CV,      url: "assets/cv.pdf" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
 
 # Extra profile lines. Off by default; set to true to show them.
 show:
@@ -84,7 +84,7 @@ interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoni
 
 publications:
   file: MyPubs.bib
-  default: all  # selected · all  (one-page mode; with tabs the home page shows Selected and the Publications page shows All)
+  default: selected  # selected · all  (one-page mode; with tabs the home page shows Selected and the Publications page shows All)
   previews: false      # show teaser images (the `preview` field in your .bib)
 
 # Extra sections, rendered after Publications in this order.
