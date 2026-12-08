@@ -38,7 +38,7 @@ show:
 # see nothing different until you commit the change here.
 theme:
   accent: "#0a3a06" # optional colour for links; leave out for plain ink
-  style: catalog       # margin (set like a paper, notes in the margin) · catalog (library index cards)
+  style: margin       # margin (set like a paper, notes in the margin) · catalog (library index cards)
   tabs: false          # true = each top-bar item opens its own page · false = one long scrolling page
   nav: true           # the top bar (needed for tabs)
   paper: dots        # plain · grid · dots
