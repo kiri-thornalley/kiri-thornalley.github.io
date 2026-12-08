@@ -14,7 +14,7 @@ pronouns: they/them                  # optional · shown with show.pronouns: tru
 #  - name: Prof. Bread
 #    url: https://example.edu/~bread
 
-avatar: assets/avatar.webp          # your photo, e.g. assets/avatar.jpg · leave empty for a monogram
+avatar: assets/profile.jpg          # your photo, e.g. assets/avatar.jpg · leave empty for a monogram
 #email: mochi@example.edu        # rendered by script, so naive scrapers never see it
 
 location: Aoao Town           # optional · shown with show.location: true
@@ -121,7 +121,7 @@ sections:
   #    Co-organiser of the Aoao ML reading group.
 
 # Optional fine-tuning
-order: [publications, experience, awards, service]   # sections below the header; the bio always sits under your name
+order: [publications, experience, research funding, awards, service]   # sections below the header; the bio always sits under your name
 # menu: [about, publications, { label: Blog, url: "https://…" }]   # top-bar items; false hides them
 footer: "© 2026 Kiri Thornalley"
 updated: auto       # auto · false · or a fixed date like 2026-11
