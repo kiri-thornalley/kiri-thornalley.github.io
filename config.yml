@@ -22,8 +22,10 @@ location: Aoao Town           # optional · shown with show.location: true
 links:                             # shown as buttons under your name (icons are picked automatically)
   - #{ label: Scholar, url: "https://scholar.google.com/" }
   - { label: GitHub,  url: "https://github.com/kiri-thornalley" }
-  - #{ label: LinkedIn, url: "https://www.linkedin.com/" }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/kiri-thornalley-a28247119/" }
   - { label: ORCID, url: "https://orcid.org/0000-0001-5318-4075" }
+  - { label: Goodreads, url: "https://www.goodreads.com/user/show/161349007-kiri-thornalley" }
+  - { label: Bluesky, url: "https://bsky.app/profile/kizzythechemist.bsky.social" }
   - { label: CV,      url: "assets/cv.pdf" }    # e.g. assets/cv.pdf — a link called CV also appears in the top bar
 
 # Extra profile lines. Off by default; set to true to show them.
