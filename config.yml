@@ -58,8 +58,9 @@ me: [Kiri Thornalley, K.A. Thornalley, Kiri A. Thornalley, Kiri Amabel Thornalle
 # ── Content ──────────────────────────────────────────────────────────────
 about: |
   **Research Interests** <br>
-  My research interests can be broadly summarised under two main areas: understanding complex (bio)physical systems using experimental and computational methods and imagining that a better academia is possible. 
+  My research interests can be broadly summarised under two main areas: understanding complex (bio)physical systems using experimental and computational methods and imagining that a better academia is possible. <br>
   **Complex (Bio)physical Systems** <br>
+  
   <br>
   **Reimagining Academia** <br>
   <p> This second theme explores how scientific technologies, organisational structures and researcher practices could be redesigned to enable broader participation in scientific discovery and challenge assumptions about what a researcher can do, how a researcher ought to work and who gets to be a scientist. <br>
@@ -80,16 +81,6 @@ interests: [Machine Learning,  Computational Modelling, Philosophy of Science, D
 #      text: Released [CounterBench v2](https://example.com) with 40 new explanation tasks.
 #    - date: 2026-09
 #      text: "*Glass-Box Agents* received an **oral** at NeurIPS 2026 — see you in San Diego."
-#    - date: 2026-06
-#      text: Started a research internship with the alignment team at Example Labs.
-#    - date: 2026-03
-#      text: Gave a talk on faithful explanations at the Meow ML Seminar.
-#    - date: 2026-01
-#      text: Two papers accepted to ICLR 2026.
-#    - date: 2025-12
-#      text: Received the National Scholarship for Graduate Students.
-#    - date: 2025-08
-#      text: Passed my qualifying exam.
 
 publications:
   file: MyPubs.bib
@@ -117,12 +108,6 @@ sections:
         title: RSC Poster2020. 2nd Place Nanoscience Category. 
   #    - date: 2025
   #      title: National Scholarship for Graduate Students, **Aoao University**
-  #    - date: 2024
-  #      title: Outstanding Graduate, **Meow University**
-  #    - date: 2023
-  #      title: ICPC Asia Regional Contest, **Silver Medal**
-  #    - date: 2022
-  #      title: National Scholarship, **Meow University**
 
   #- title: Service
   #  markdown: |
