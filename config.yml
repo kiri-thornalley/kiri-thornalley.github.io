@@ -60,11 +60,11 @@ about: |
   **Research Interests** <br>
   My research interests can be broadly summarised under two main areas: understanding complex (bio)physical systems using experimental and computational methods and imagining that a better academia is possible. 
   **Complex (Bio)physical Systems** <br>
-
+  <br>
   **Reimagining Academia** <br>
   <p> This second theme explores how scientific technologies, organisational structures and researcher practices could be redesigned to enable broader participation in scientific discovery and challenge assumptions about what a researcher can do, how a researcher ought to work and who gets to be a scientist. <br>
-  Here, I am particularly interested in the organisation of large-scale, multi-institutional scientific collaborations and how these may be studied and understood through graph theory, meta-research into the practices and assumptions that shape academic work and the broader philosophical questions that are raised by the ongoing development of self-driving laboratories. 
-  What happens if we **stop evaluating these novel technologies through productivity metrics alone**, instead considering automation as **augmentation of scientific agency**, rather than simply as a means to remove human labour?  
+  In the latter, I am particularly interested in the broader philosophical questions that are raised by the ongoing development of self-driving laboratories. <br>
+  What happens if we *stop evaluating these novel technologies through productivity metrics alone*, instead considering automation as *augmentation of scientific agency*, rather than simply as a means to remove human labour?  
 
 
 
@@ -104,17 +104,17 @@ sections:
       - date: 2019 – 2024
         title: PhD Researcher, **University of Strathclyde**
         detail: Strathyclyde Institute of Pharmacy and Biomedical Sciences · Supervisors Dr Cameron Brown and Professor Blair Johnston
+      - date: 2016 – 2018
+        title: MSc by Research, **University of York**
+        detail: Department of Chemistry · Supervisors Professor David K. Smith. 
+      - date: 2012 – 2016
+        title: BSc (Hons) Chemistry, **University of Sheffield** 
+        detail: 
 
-  - title: Research Funding
+  - title: Awards
     items:
-      - date: 2025-10
-        title: Government of Ireland Postdoctoral Fellowship
-        detail: Chemical reaction network machine learning to unravel hidden biochemical connections. Jointly developed the project concept with collaborators at University College Dublin. Responsible for overall project direction and preparation of funding proposal. 
-
-  #- title: Awards
-  #  items:
-  #    - date: 2026
-  #      title: Example Labs PhD Fellowship, **Aoao University**
+      - date: 2020
+        title: RSC Poster2020. 2nd Place Nanoscience Category. 
   #    - date: 2025
   #      title: National Scholarship for Graduate Students, **Aoao University**
   #    - date: 2024
