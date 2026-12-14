@@ -57,14 +57,21 @@ me: [Kiri Thornalley, K.A. Thornalley, Kiri A. Thornalley, Kiri Amabel Thornalle
 
 # ── Content ──────────────────────────────────────────────────────────────
 about: |
-  I like asking what happens when you bring two things together that aren't usually put in the same room. 
-  My interests range from computational and experimental science to visual communication, pedagogy and the occasional foray into rather unexpected corners of the literature — hello, Crip Theory.
+  **Research Interests** <br>
+  My research interests can be broadly summarised under two main areas: understanding complex (bio)physical systems using experimental and computational methods and imagining that a better academia is possible. 
+  **Complex (Bio)physical Systems** <br>
+
+  **Reimagining Academia** <br>
+  <p> This second theme explores how scientific technologies, organisational structures and researcher practices could be redesigned to enable broader participation in scientific discovery and challenge assumptions about what a researcher can do, how a researcher ought to work and who gets to be a scientist. <br>
+  Here, I am particularly interested in the organisation of large-scale, multi-institutional scientific collaborations and how these may be studied and understood through graph theory, meta-research into the practices and assumptions that shape academic work and the broader philosophical questions that are raised by the ongoing development of self-driving laboratories. 
+  What happens if we **stop evaluating these novel technologies through productivity metrics alone**, instead considering automation as **augmentation of scientific agency**, rather than simply as a means to remove human labour?  
+
 
 
 # One line you want every visitor to see, e.g. that you're on the job market.
 #callout: I'm on the **industry job market in 2027**, looking for research roles in interpretability and human–AI interaction.
 
-interests: [Interpretability, Human–AI interaction, Evaluation, Causal reasoning]
+interests: [Machine Learning,  Computational Modelling, Philosophy of Science, Disability Studies and Crip Theory]
 
 #news:
 #  show: 4             # older items fold under “Show all”
